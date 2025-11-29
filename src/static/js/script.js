@@ -164,9 +164,9 @@ function pagesLoader(){
 // GSAP Smoother
 function createSmooth(){
 
-	// gsap.set(smoother, { scrollTop: 0 })
+	gsap.set(smoother, { scrollTop: 0 })
 
-	// window.scroll(0, 0)
+	window.scroll(0, 0)
 
 	smoother = ScrollSmoother.create({
 		smooth: true,
@@ -1105,9 +1105,9 @@ function hero(){
 
 		.call(function(){
 
-			// build()
+			build()
 
-			// tl1.restart()
+			tl1.restart()
 
 		})
 
