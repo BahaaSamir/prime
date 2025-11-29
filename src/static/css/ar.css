@@ -1,0 +1,46 @@
+/*!
+	* AR Stylesheet
+*/
+body,
+input,
+select,
+textarea {
+	font-family: "Cairo", sans-serif;
+}
+
+body,
+input,
+select,
+textarea,
+.yara_text,
+.resp_msg,
+.msg_box_set,
+.hero_block,
+.hero_chat_head {
+	direction: rtl;
+}
+
+._underline:before {
+	transform-origin: 100% 100%;
+}
+
+.xxx svg {
+	transform: scaleX(-1)
+}
+
+/* Left & Right */
+.human_progress,
+.human_menu li:before {
+	right: 0;
+}
+
+/* Margin */
+
+/* Padding */
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+}
+
+@media (max-width: 600px) {
+}

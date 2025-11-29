@@ -1,0 +1,23 @@
+/*!
+	* EN Stylesheet
+*/
+._underline:before {
+	transform-origin: 0 0;
+}
+
+/* Left & Right */
+.human_progress,
+.human_menu li:before {
+	left: 0;
+}
+
+/* Margin */
+
+/* Padding */
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+}
+
+@media (max-width: 600px) {
+}
