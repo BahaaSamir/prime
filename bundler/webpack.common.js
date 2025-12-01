@@ -96,7 +96,6 @@ module.exports = {
         { from: SRC('static/images'), to: 'images', noErrorOnMissing: true },
         { from: SRC('static/videos'), to: 'videos', noErrorOnMissing: true },
         { from: SRC('static/files'),  to: 'files',  noErrorOnMissing: true },
-        { from: SRC('static/fonts'),  to: 'fonts',  noErrorOnMissing: true },
         { from: SRC('static/css'),    to: 'css/', noErrorOnMissing: true },
       ],
     }),
