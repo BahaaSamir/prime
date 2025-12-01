@@ -10,14 +10,19 @@
 .human_menu li:before {
 	left: 0;
 }
-
-/* Margin */
-
-/* Padding */
-
-/* Responsiveness */
-@media (max-width: 1024px) {
+.yara_icon_box h5 {
+	right: 4.5em;
 }
 
-@media (max-width: 600px) {
+.yara_icon_box h5 span {
+	right: 0;
+}
+
+/* Padding */
+.msg_box_set {
+	padding: 0.25em 0.25em 0.25em 0.75em;
+}
+
+.hc_bottom .msg_box_set {
+	padding: 0.5em 0.5em 0.5em 0.75em;
 }

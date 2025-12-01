@@ -1948,7 +1948,7 @@ function human(){
 
 		if(chatTL){ chatTL.kill() }
 
-		chatTL = new gsap.timeline()
+		chatTL = new gsap.timeline({ repeat: -1 })
 
 		chatTL
 
@@ -1982,6 +1982,8 @@ function human(){
 		.to('#listening .resp_msgs', 0.5, { y: '0', ease: 'power3.out' }, 6)
 
 		.to('#yara_msg_a .msg_b', 0.5, { autoAlpha: 1, ease: 'power3.out' }, 6.25)
+
+		.to('#listening .resp_msgs_wrap', 0.5, { autoAlpha: 0, ease: 'power3.out' }, 8)
 
 
 	}
@@ -2045,7 +2047,7 @@ function human(){
 
 		if(chatTL){ chatTL.kill() }
 
-		chatTL = new gsap.timeline()
+		chatTL = new gsap.timeline({ repeat: -1 })
 
 		chatTL
 
@@ -2072,6 +2074,8 @@ function human(){
 		.to('#response .resp_msgs', 0.75, { y: 0, ease: 'power3.out' }, 4.25)
 
 		.to('#response .msg_b', 0.5, { autoAlpha: 1, ease: 'power3.out' }, 4.25)
+
+		.to('#response .resp_msgs_wrap', 0.5, { autoAlpha: 0, ease: 'power3.out' }, 6)
 
 
 	}

@@ -1058,10 +1058,6 @@ header {
 	position: relative;
 }
 
-.hc_bottom .msg_box_set {
-	padding: 0.5em 0.5em 0.5em 0.75em;
-}
-
 .hero_chat_box .typing_set {
 	padding: 0.7em;
 }
@@ -1153,7 +1149,6 @@ header {
 
 .yara_icon_box h5 {
 	position: absolute;
-	right: 4.5em;
 	top: 0;
 	bottom: 0;
 	display: flex;
@@ -1164,7 +1159,6 @@ header {
 .yara_icon_box h5 span {
 	position: absolute;
 	white-space: nowrap;
-	right: 0;
 }
 
 .yara_icon {
@@ -1198,6 +1192,11 @@ header {
 	overflow: hidden;
 }
 
+.yara_side:nth-child(2) {
+	z-index: 99;
+	position: relative;
+}
+
 .yara_side_b .line_wrapper:nth-child(2) {
 	position: absolute;
 	top: 50%;
@@ -1219,7 +1218,6 @@ header {
 
 .yara_wrap {
 	position: relative;
-	direction: ltr;
 }
 
 .yara_bolt {
@@ -1597,6 +1595,7 @@ header {
 .cult_wrap,
 .ins_wrap,
 .sr_lines,
+.resp_wrap,
 .smart_motion_wrap {
 	direction: ltr;
 }
